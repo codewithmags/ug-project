@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple HTML HomePage</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        .header {
+            background-color: #008000;
+            color: #fff;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            text-decoration: none;
+            color: #fff;
+            animation: blinker 1s linear infinite;
+        }
+
+        @keyframes blinker {
+            50% {
+                opacity: 0;
+            }
+        }
+
+        .nav-items a {
+            color: #240cfa;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .nav-items a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .intro h1 {
+            font-size: 36px;
+            color: #e9c318;
+           
+        }
+
+        .achievements {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 40px;
+        }
+
+        .work {
+            text-align: center;
+        }
+
+        .work img {
+            width: 80px;
+            height: auto;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+
+        .work-heading {
+            font-size: 18px;
+            color: #008000;
+        }
+
+        .about-me {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+        .about-me-text {
+            flex: 1;
+            padding-right: 20px;
+        }
+
+        .about-me h2 {
+            font-size: 24px;
+            color: #008000;
+            margin-bottom: 10px;
+        }
+
+        .about-me p {
+            color: #333;
+            line-height: 1.5;
+        }
+
+        .footer {
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .bottom-links {
+            margin-top: 20px;
+        }
+
+        .links a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .copy {
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <a href="#" class="logo">AgriTechHarbor</a>
+        <nav class="nav-items">
+            <a href="index.html">Home</a>
+            <a href="signup.html">Sign up</a>
+            <a href="se&va.html">Sessions & Varieties</a>
+        </nav>
+    </header>
+    <main>
+        <div class="intro">
+            <h1>Welcome to AgriTechHarbor</h1>
+        </div>
+        <div class="achievements">
+            <div class="work">
+                <a href="seedss.html"><img src="image/p8.ico" alt="Seeds"></a>
+                <p class="work-heading">Seeds</p>
+            </div>
+            <div class="work">
+                <a href="fer.html"><img src="image/p7.ico" alt="Fertilizers"></a>
+                <p class="work-heading">Fertilizers</p>
+            </div>
+            <div class="work">
+                <a href="ani.html"><img src="image/p5.png" alt="Animals"></a>
+                <p class="work-heading">Animals</p>
+            </div>
+        </div>
+        <div class="about-me">
+            <div class="about-me-text">
+                <h2>About Agri Online Exchange Products</h2>
+                <p>Agri Exchange is the name given to the Trade portal. An attempt, first of its kind has been endeavored by APEDA, Govt. of India, where online trading is the specialty. In its stride, joint collaboration of UNCTAD and Ministry of Agriculture has given the portal a shape.</p>
+            </div>
+            <img src="image/p3.jpg" alt="About Image">
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="copy">© 2024 AOEP</div>
+        <div class="bottom-links">
+            <div class="links">
+                <span>More Info</span>
+                <a href="index.html">Home</a>
+                <a href="signup.html">Sign up</a>
+                <a href="dash.html">Submit an Ad</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
